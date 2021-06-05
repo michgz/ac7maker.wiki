@@ -46,7 +46,7 @@
 |    |    |
 |----|----|
 |48 02 00 _vv_|Same as 42 01 _vv_|
-|48 03 01 _uu_ _vv_|Delay Time (100*_uu_ + _vv_ milliseconds)|
+|48 03 01 _uu_ _vv_|Delay Time (100*_uu_ + _vv_, units of approx. 0.30 milliseconds. Maximum 2972)|
 |48 02 02 _vv_|Delay decay rate|
 |48 02 03 _vv_|Delay high damp|
 |48 02 04 _vv_|Delay L time ratio|
