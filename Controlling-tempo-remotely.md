@@ -36,7 +36,7 @@ Parameters 6 and 7 are normally 120. As long as we always write 120 to these par
 The keyboard can accept tempo values 20-255. However, since Parameter 5 must be at least 30, the only way to write tempo values 20-29 is by using Parameter 6 to divide down a larger value.
 
 # Procedure
-In summary, the sequence to change tempo (30-255) is:
+In summary, the sequence to change tempo is:
 
 `F0 44 19 01 7F 01 2A 03 00 00 00 00 00 00 00 00 00 00 05 00 00 00 00 00 ll mm F7`
 
