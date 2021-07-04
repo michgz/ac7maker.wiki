@@ -8,14 +8,12 @@ Writing Category 42 Memory 3 Parameter 0 causes certain events in the keyboard:
 |---|---|
 |0|Set to no sound|
 |1|Set to "Grand piano" preset|
-|2|Update tempo; see details below|
+|2|Update tempo|
 
 ## Set to no sound
 All keyboard tones set to empty, so no sound is produced.
 ## Set to "Grand Piano" preset
-All keyboard tones are set to 561 GM PIANO 1. This seems similar to the "Grand Piano" preset button on Yamaha PSR keyboards.
-
-_TODO:_ Category 2 Memory 2 has 561 GM PIANO 1 in all keyboard tone slots. Experiment to see if changing the contents of Category 2 Memory 2 changes this.
+All keyboard tones are set to 561 GM PIANO 1, as in Category 2 Memory 2. This seems similar to the "Grand Piano" preset button on Yamaha PSR keyboards.
 
 ## Update tempo
 Sets the tempo of the keyboard to the value in Parameter 5 (all parameters here are in Category 42 Memory 3). The following sequence is required:
@@ -29,9 +27,13 @@ On the event being triggered, the following happens:
 2. The value of Parameter 6 is changed to (Parameter 7).
 3. Tempo of the keyboard is updated to be the new value in Parameter 5, in units of Quarter Notes per Minute (QNPM).
 
-The beat value in the keyboard (quavers or crotchets) isn't changed, and the keyboard shows tempo in Beats per Minute (BPM). As an example, if the keyboard is showing "♪=198" and the new value of Parameter 5 is 160 after the event, the keyboard will be showing "♪=320".
+The beat value in the keyboard (quavers or crotchets) isn't changed, and the keyboard shows tempo in Beats per Minute (BPM). As an example, if the keyboard is showing "♪=198" and the new value of Parameter 5 is 160 after the event, the keyboard will show "♪=320".
 
 Parameters 6 and 7 are normally 120. As long as we always write 120 to these parameters, the keyboard tempo will always just be equal to the value written to Parameter 5 (aside for corrections between QNPM and BPM).
+
+### Setting tempo less than 30
+
+The keyboard can accept tempo values 20-29. However, since Parameter 5 must be at least 30, the only way to write tempo under 30 is by using Parameter 6.
 
 # Procedure
 In summary, the sequence to change tempo is:
@@ -46,7 +48,7 @@ In summary, the sequence to change tempo is:
 
 | | |
 |---|---|
-|30 QNPM:|<span style="color:orange">2E 00</span>|
+|30 QNPM:|<span style="color:orange">1E 00</span>|
 |60 QNPM:|<span style="color:orange">3C 00</span>|
 |120 QNPM:|<span style="color:orange">78 00</span>|
 |160 QNPM:|<span style="color:orange">20 01</span>|
