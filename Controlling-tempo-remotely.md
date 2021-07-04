@@ -36,14 +36,14 @@ Parameters 6 and 7 are normally 120. As long as we always write 120 to these par
 # Procedure
 In summary, the sequence to change tempo is:
 
-`F0 44 19 01 7F 01 2A 03 00 00 00 00 00 00 00 00 00 00 05 00 00 00 00 00 <span style="color:orange">ll mm</span> F7
+`F0 44 19 01 7F 01 2A 03 00 00 00 00 00 00 00 00 00 00 05 00 00 00 00 00 ll mm F7
 F0 44 19 01 7F 01 2A 03 00 00 00 00 00 00 00 00 00 00 07 00 00 00 00 00 78 00 F7
 F0 44 19 01 7F 01 2A 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 F7`
 
 <span style="color:orange">ll mm</span> is the desired tempo in MIDI 7bit+7bit format. Some example values:
 
-`30 QNPM:  <span style="color:orange">2E 00</span>
-60 QNPM:  <span style="color:orange">3C 00</span>
-120 QNPM:  <span style="color:orange">78 00</span>
-160 QNPM:  <span style="color:orange">20 01</span>
-255 QNPM:  <span style="color:orange">7F 01</span>`
+|30 QNPM:|<span style="color:orange">2E 00</span>|
+|60 QNPM:|<span style="color:orange">3C 00</span>|
+|120 QNPM:|<span style="color:orange">78 00</span>|
+|160 QNPM:|<span style="color:orange">20 01</span>|
+|255 QNPM:|<span style="color:orange">7F 01</span>|
