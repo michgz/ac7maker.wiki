@@ -15,7 +15,7 @@ All keyboard tones set to empty, so no sound is produced.
 ## Set to "Grand Piano" preset
 All keyboard tones are set to 561 GM PIANO 1. This seems similar to the "Grand Piano" preset button on Yamaha PSR keyboards.
 
-_TODO: _Category 2 Memory 2 has 561 GM PIANO 1 in all keyboard tone slots. Experiment to see if changing the contents of Category 2 Memory 2 changes this.
+_TODO:_ Category 2 Memory 2 has 561 GM PIANO 1 in all keyboard tone slots. Experiment to see if changing the contents of Category 2 Memory 2 changes this.
 
 ## Update tempo
 Sets the tempo of the keyboard to the value in Parameter 5 (all parameters here are in Category 42 Memory3). The following sequence is required:
