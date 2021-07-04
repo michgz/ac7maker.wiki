@@ -18,7 +18,7 @@ All keyboard tones are set to 561 GM PIANO 1. This seems similar to the "Grand P
 _TODO:_ Category 2 Memory 2 has 561 GM PIANO 1 in all keyboard tone slots. Experiment to see if changing the contents of Category 2 Memory 2 changes this.
 
 ## Update tempo
-Sets the tempo of the keyboard to the value in Parameter 5 (all parameters here are in Category 42 Memory3). The following sequence is required:
+Sets the tempo of the keyboard to the value in Parameter 5 (all parameters here are in Category 42 Memory 3). The following sequence is required:
 1. Write Parameter 5 
 2. (optional) write Parameter 6
 3. Write Parameter 7
@@ -36,14 +36,14 @@ Parameters 6 and 7 are normally 120. As long as we always write 120 to these par
 # Procedure
 In summary, the sequence to change tempo is:
 
-F0 44 19 01 7F 01 2A 03 00 00 00 00 00 00 00 00 00 00 05 00 00 00 00 00 <span style="color:orange">ll mm</span> F7
+`F0 44 19 01 7F 01 2A 03 00 00 00 00 00 00 00 00 00 00 05 00 00 00 00 00 <span style="color:orange">ll mm</span> F7
 F0 44 19 01 7F 01 2A 03 00 00 00 00 00 00 00 00 00 00 07 00 00 00 00 00 78 00 F7
-F0 44 19 01 7F 01 2A 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 F7
+F0 44 19 01 7F 01 2A 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 F7`
 
 <span style="color:orange">ll mm</span> is the desired tempo in MIDI 7bit+7bit format. Some example values:
 
-30 QNPM:  <span style="color:orange">2E 00</span>
+`30 QNPM:  <span style="color:orange">2E 00</span>
 60 QNPM:  <span style="color:orange">3C 00</span>
 120 QNPM:  <span style="color:orange">78 00</span>
 160 QNPM:  <span style="color:orange">20 01</span>
-255 QNPM:  <span style="color:orange">7F 01</span>
+255 QNPM:  <span style="color:orange">7F 01</span>`
